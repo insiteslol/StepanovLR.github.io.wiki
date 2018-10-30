@@ -12,3 +12,5 @@ _Диаграмма классов и Текст_
 
 _Диаграмма прецедентов и Текст_
 ## ![](https://raw.githubusercontent.com/insiteslol/StepanovLR.github.io/master/Classses.png)
+
+##  Лабораторная 2
