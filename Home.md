@@ -3,7 +3,7 @@
 
 * Создание IDEF0-диаграмм в RAMUS:
 
-![](https://raw.githubusercontent.com/insiteslol/StepanovLR.github.io/master/LR1.PNG)
+![](https://github.com/insiteslol/StepanovLR.github.io/blob/master/01_A0.png)
 
 * Создание диаграммы классов и диаграммы пролцентов:
 
